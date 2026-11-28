@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pt
+firebase_key.json
+alerts/screenshots/*
+alerts/alerts.db
+*.mp4
+*.avi
+*.mov
+*.mkv
+.vscode/
